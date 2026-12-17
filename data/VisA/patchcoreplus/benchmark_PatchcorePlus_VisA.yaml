@@ -1,0 +1,26 @@
+accelerator:
+  - cpu
+benchmark:
+  seed: 42
+  model:
+    class_path: anomalib.models.PatchcorePlus
+    init_args:
+      coarse_sampling_ratio: 0.02
+      fine_sampling_ratio: 0.002
+  data:
+    class_path: Visa
+    init_args:
+      category:
+        grid:
+          - pcb1
+          - pcb2
+          - pcb3
+          - pcb4
+          - capsules
+          - candle
+          - macaroni1
+          - macaroni2
+          - cashew
+          - chewinggum
+          - fryum
+          - pipe_fryum

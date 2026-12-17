@@ -1,0 +1,28 @@
+accelerator:
+  - cpu
+benchmark:
+  seed: 42
+  model:
+    class_path: anomalib.models.PatchcorePlus
+    init_args:
+      enable_calibration: False
+  data:
+    class_path: MVTecAD
+    init_args:
+      category:
+        grid:
+          - bottle
+          - cable
+          - capsule
+          - hazelnut
+          - metal_nut
+          - pill
+          - screw
+          - toothbrush
+          - transistor
+          - zipper
+          - carpet
+          - grid
+          - leather
+          - tile
+          - wood
